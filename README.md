@@ -1,4 +1,4 @@
-# 🌸 蓝莲花 XSS 在线平台
+# 🌸 蓝莲花 XSS 在线平台源码 github版(还有Go和php版)
 
 <div align="center">
 
@@ -9,9 +9,13 @@
 
 **专业的XSS漏洞检测与Web安全测试平台**
 
-[🌐 官网](https://xss.li) | [📚 文档](#快速开始) | [💬 社区](https://t.me/hackhub7)
+[🌐 官网](https://xss.li)  | [💬 telegram技术合作联系](https://t.me/hackhub7)
 
 </div>
+<img width="2215" height="1637" alt="xss4" src="https://github.com/user-attachments/assets/db4045d1-dee5-4df1-a33b-6850b8ec05d0" />
+<img width="2311" height="1732" alt="xss3" src="https://github.com/user-attachments/assets/730a36df-4844-4c44-9701-b9eeff8b6046" />
+<img width="2061" height="1731" alt="xss2" src="https://github.com/user-attachments/assets/dd857091-3d31-4165-93ed-4c4c04b734fb" />
+<img width="2140" height="1806" alt="xss1" src="https://github.com/user-attachments/assets/d79ae516-52d8-4eef-85c3-1936c89450a4" />
 
 ---
 
@@ -420,3 +424,4 @@ docker-compose logs -f
 Made with ❤️ by Security Researchers
 
 </div>
+
